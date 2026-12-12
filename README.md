@@ -8,18 +8,10 @@ A small mod for the Claude desktop app. It adds a **Text size** dropdown just ab
 
 ## Install
 
-At the prompt of a terminal session:
-
-```
-/plugin install text-size --marketplace tromano175/claude-text-size
-```
-
-Answer `y` to add the marketplace, then pick a scope.
-
-From a shell:
+In a terminal (Terminal on a Mac), run:
 
 ```bash
 claude plugin install text-size --marketplace tromano175/claude-text-size
 ```
 
-In the desktop app, where `/plugin` does not run: click + next to the prompt box, then Plugins, Add marketplace with `tromano175/claude-text-size`, then Add plugin.
+Then start a new Claude session (or quit and reopen the Claude app). The Text size dropdown appears above the message box.
