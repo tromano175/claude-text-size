@@ -1,0 +1,5 @@
+{
+  "name": "claude-text-size",
+  "owner": { "name": "tromano175" },
+  "plugins": [{ "name": "text-size", "source": "./" }]
+}

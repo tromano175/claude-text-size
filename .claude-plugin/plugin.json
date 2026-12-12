@@ -1,0 +1,1 @@
+{ "name": "text-size", "version": "0.1.0", "description": "A Text size dropdown above the prompt that sets how large the conversation text is", "types": "./types/index.d.ts" }
